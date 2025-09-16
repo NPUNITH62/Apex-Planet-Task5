@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniShop - E-commerce Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">MiniShop</h1>
+    <nav>
+      <button id="cartBtn" aria-label="Open cart">Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to MiniShop</h2>
+      <p>Demo e-commerce app - add products to cart, view totals, and persist cart using localStorage.</p>
+    </section>
+
+    <section id="products" class="products-grid" aria-live="polite"></section>
+
+    <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+      <button id="closeCart" class="close">×</button>
+      <h3>Your Cart</h3>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-summary">
+        <div>Subtotal: <span id="subtotal">₹0.00</span></div>
+        <button id="clearCart" class="btn">Clear Cart</button>
+        <button id="checkout" class="btn primary">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made for demo — optimized for performance & responsiveness.</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
